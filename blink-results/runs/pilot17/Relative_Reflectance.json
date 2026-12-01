@@ -1,0 +1,3803 @@
+{
+  "targets": {
+    "Spatial_Relation": [
+      {
+        "id": "val_Spatial_Relation_68",
+        "group": "val_Spatial_Relation_68",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9757003784179688,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_35",
+        "group": "val_Spatial_Relation_35",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3884177803993225,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_84",
+        "group": "val_Spatial_Relation_84",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.125,
+        "loss": 0.2830386161804199,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_86",
+        "group": "val_Spatial_Relation_86",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7586007714271545,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_5",
+        "group": "val_Spatial_Relation_5",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.875,
+        "loss": 0.14435666799545288,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_64",
+        "group": "val_Spatial_Relation_64",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6950349807739258,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_97",
+        "group": "val_Spatial_Relation_97",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.75,
+        "loss": 0.16119587421417236,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_13",
+        "group": "val_Spatial_Relation_13",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.375,
+        "loss": 0.22690671682357788,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_81",
+        "group": "val_Spatial_Relation_81",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.5,
+        "loss": 0.082928866147995,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_42",
+        "group": "val_Spatial_Relation_42",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.375,
+        "loss": 0.09098831564188004,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_77",
+        "group": "val_Spatial_Relation_77",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.25,
+        "loss": 0.10337977856397629,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_140",
+        "group": "val_Spatial_Relation_140",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 3.75,
+        "loss": 0.02408693917095661,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_31",
+        "group": "val_Spatial_Relation_31",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.875,
+        "loss": 0.14397718012332916,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_2",
+        "group": "val_Spatial_Relation_2",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.125,
+        "loss": 1.409185767173767,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_61",
+        "group": "val_Spatial_Relation_61",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.875,
+        "loss": 0.14332841336727142,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_4",
+        "group": "val_Spatial_Relation_4",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.875,
+        "loss": 0.3497309386730194,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_141",
+        "group": "val_Spatial_Relation_141",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.8999770283699036,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_88",
+        "group": "val_Spatial_Relation_88",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.5,
+        "loss": 0.20239312946796417,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_120",
+        "group": "val_Spatial_Relation_120",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8282375335693359,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_52",
+        "group": "val_Spatial_Relation_52",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3881758153438568,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_39",
+        "group": "val_Spatial_Relation_39",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.25,
+        "loss": 0.10119221359491348,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_38",
+        "group": "val_Spatial_Relation_38",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.875,
+        "loss": 0.35068279504776,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_96",
+        "group": "val_Spatial_Relation_96",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.125,
+        "loss": 0.1149531900882721,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_22",
+        "group": "val_Spatial_Relation_22",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.875,
+        "loss": 0.05706726759672165,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_99",
+        "group": "val_Spatial_Relation_99",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.1382865905761719,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_21",
+        "group": "val_Spatial_Relation_21",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.75,
+        "loss": 0.161703959107399,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_108",
+        "group": "val_Spatial_Relation_21",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.625,
+        "loss": 0.18155509233474731,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_23",
+        "group": "val_Spatial_Relation_23",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.0,
+        "loss": 0.314535915851593,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_60",
+        "group": "val_Spatial_Relation_60",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5247966051101685,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_117",
+        "group": "val_Spatial_Relation_117",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.875,
+        "loss": 0.14934270083904266,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_107",
+        "group": "val_Spatial_Relation_107",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5783146023750305,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_134",
+        "group": "val_Spatial_Relation_134",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.625,
+        "loss": 0.07253758609294891,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_17",
+        "group": "val_Spatial_Relation_17",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.375,
+        "loss": 0.09103958308696747,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_27",
+        "group": "val_Spatial_Relation_17",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.875,
+        "loss": 0.05726350471377373,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_25",
+        "group": "val_Spatial_Relation_25",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3893902897834778,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_37",
+        "group": "val_Spatial_Relation_37",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.375,
+        "loss": 0.23038427531719208,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_102",
+        "group": "val_Spatial_Relation_102",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.375,
+        "loss": 0.2278151661157608,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_36",
+        "group": "val_Spatial_Relation_36",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6949524283409119,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_121",
+        "group": "val_Spatial_Relation_121",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.875,
+        "loss": 1.224953293800354,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_48",
+        "group": "val_Spatial_Relation_48",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.25,
+        "loss": 0.579455554485321,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_69",
+        "group": "val_Spatial_Relation_69",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.625,
+        "loss": 0.18104097247123718,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_33",
+        "group": "val_Spatial_Relation_33",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5770567655563354,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_29",
+        "group": "val_Spatial_Relation_29",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.25,
+        "loss": 0.5776820182800293,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_112",
+        "group": "val_Spatial_Relation_112",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6946693062782288,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_15",
+        "group": "val_Spatial_Relation_15",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.375,
+        "loss": 0.22884833812713623,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_32",
+        "group": "val_Spatial_Relation_32",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.0,
+        "loss": 0.12759865820407867,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_124",
+        "group": "val_Spatial_Relation_124",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.0,
+        "loss": 0.31458091735839844,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_1",
+        "group": "val_Spatial_Relation_1",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.375,
+        "loss": 0.22831718623638153,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_139",
+        "group": "val_Spatial_Relation_139",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.75,
+        "loss": 0.06573981791734695,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_87",
+        "group": "val_Spatial_Relation_87",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.0,
+        "loss": 0.3165792226791382,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_63",
+        "group": "val_Spatial_Relation_63",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6961112022399902,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_85",
+        "group": "val_Spatial_Relation_85",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.8998327255249023,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_47",
+        "group": "val_Spatial_Relation_47",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.524886429309845,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_135",
+        "group": "val_Spatial_Relation_135",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.375,
+        "loss": 0.2265295535326004,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_75",
+        "group": "val_Spatial_Relation_75",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.0,
+        "loss": 0.12928564846515656,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_49",
+        "group": "val_Spatial_Relation_49",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.4755438566207886,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_57",
+        "group": "val_Spatial_Relation_57",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -1.625,
+        "loss": 1.8057746887207031,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_3",
+        "group": "val_Spatial_Relation_3",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.875,
+        "loss": 0.14371134340763092,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_45",
+        "group": "val_Spatial_Relation_45",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.25,
+        "loss": 0.5772164463996887,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_98",
+        "group": "val_Spatial_Relation_98",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 3.25,
+        "loss": 0.03985721245408058,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_133",
+        "group": "val_Spatial_Relation_133",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.125,
+        "loss": 0.11429020017385483,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_132",
+        "group": "val_Spatial_Relation_132",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.4308779239654541,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_19",
+        "group": "val_Spatial_Relation_19",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5776786804199219,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_78",
+        "group": "val_Spatial_Relation_78",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.0,
+        "loss": 0.3153209388256073,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_118",
+        "group": "val_Spatial_Relation_118",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.975172221660614,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_62",
+        "group": "val_Spatial_Relation_62",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 4.25,
+        "loss": 0.016847465187311172,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_131",
+        "group": "val_Spatial_Relation_131",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.38926535844802856,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_11",
+        "group": "val_Spatial_Relation_11",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 3.875,
+        "loss": 0.02165902964770794,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_54",
+        "group": "val_Spatial_Relation_54",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 3.5,
+        "loss": 0.031321749091148376,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_41",
+        "group": "val_Spatial_Relation_41",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.5,
+        "loss": 0.20247958600521088,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_9",
+        "group": "val_Spatial_Relation_9",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.75,
+        "loss": 0.1607866883277893,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_129",
+        "group": "val_Spatial_Relation_129",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.47583532333374023,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_93",
+        "group": "val_Spatial_Relation_93",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.0,
+        "loss": 0.12798146903514862,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_16",
+        "group": "val_Spatial_Relation_16",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.577717125415802,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_71",
+        "group": "val_Spatial_Relation_71",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6946377158164978,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_44",
+        "group": "val_Spatial_Relation_44",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.0,
+        "loss": 0.3144610524177551,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_28",
+        "group": "val_Spatial_Relation_28",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6337689161300659,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_127",
+        "group": "val_Spatial_Relation_127",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5774779319763184,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_104",
+        "group": "val_Spatial_Relation_104",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.125,
+        "loss": 0.2818639576435089,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_137",
+        "group": "val_Spatial_Relation_137",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5244002342224121,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_70",
+        "group": "val_Spatial_Relation_70",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.25,
+        "loss": 0.1020345687866211,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_92",
+        "group": "val_Spatial_Relation_92",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.125,
+        "loss": 0.28235286474227905,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_20",
+        "group": "val_Spatial_Relation_20",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.125,
+        "loss": 0.2829430401325226,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_26",
+        "group": "val_Spatial_Relation_26",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.48065218329429626,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_115",
+        "group": "val_Spatial_Relation_115",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7589079737663269,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_103",
+        "group": "val_Spatial_Relation_103",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 3.375,
+        "loss": 0.03535841032862663,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_106",
+        "group": "val_Spatial_Relation_106",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.25,
+        "loss": 0.1024467721581459,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_126",
+        "group": "val_Spatial_Relation_126",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.25,
+        "loss": 0.10435207933187485,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_8",
+        "group": "val_Spatial_Relation_8",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.375,
+        "loss": 0.22700665891170502,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_72",
+        "group": "val_Spatial_Relation_72",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.625,
+        "loss": 0.18096010386943817,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_18",
+        "group": "val_Spatial_Relation_18",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.875,
+        "loss": 0.14367841184139252,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_53",
+        "group": "val_Spatial_Relation_53",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.975526750087738,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_94",
+        "group": "val_Spatial_Relation_94",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.375,
+        "loss": 0.22676628828048706,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_123",
+        "group": "val_Spatial_Relation_123",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 4.25,
+        "loss": 0.017442286014556885,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_89",
+        "group": "val_Spatial_Relation_89",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.0,
+        "loss": 0.31474485993385315,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_111",
+        "group": "val_Spatial_Relation_111",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -1.375,
+        "loss": 1.6011996269226074,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_130",
+        "group": "val_Spatial_Relation_130",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.625,
+        "loss": 1.0548005104064941,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_83",
+        "group": "val_Spatial_Relation_83",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6338841319084167,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_66",
+        "group": "val_Spatial_Relation_66",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.0,
+        "loss": 0.12874813377857208,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_110",
+        "group": "val_Spatial_Relation_110",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.0,
+        "loss": 0.12922362983226776,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_100",
+        "group": "val_Spatial_Relation_100",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.125,
+        "loss": 0.7592397332191467,
+        "correct": false
+      },
+      {
+        "id": "val_Spatial_Relation_65",
+        "group": "val_Spatial_Relation_65",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6945781111717224,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_7",
+        "group": "val_Spatial_Relation_7",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.875,
+        "loss": 0.35016703605651855,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_30",
+        "group": "val_Spatial_Relation_30",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.0,
+        "loss": 0.3150879144668579,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_73",
+        "group": "val_Spatial_Relation_73",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.5,
+        "loss": 0.08039569109678268,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_46",
+        "group": "val_Spatial_Relation_46",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.625,
+        "loss": 0.07304058223962784,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_76",
+        "group": "val_Spatial_Relation_76",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6338740587234497,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_95",
+        "group": "val_Spatial_Relation_95",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.75,
+        "loss": 0.16240182518959045,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_79",
+        "group": "val_Spatial_Relation_79",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.47568070888519287,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_109",
+        "group": "val_Spatial_Relation_109",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.875,
+        "loss": 0.1445624977350235,
+        "correct": true
+      },
+      {
+        "id": "val_Spatial_Relation_136",
+        "group": "val_Spatial_Relation_136",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 2.75,
+        "loss": 0.06390313804149628,
+        "correct": true
+      }
+    ],
+    "Object_Localization": [
+      {
+        "id": "val_Object_Localization_88",
+        "group": "val_Object_Localization_88",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.4765930771827698,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_42",
+        "group": "val_Object_Localization_42",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.056044578552246,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_45",
+        "group": "val_Object_Localization_45",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5245559215545654,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_20",
+        "group": "val_Object_Localization_20",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5257832407951355,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_60",
+        "group": "val_Object_Localization_60",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7624064087867737,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_8",
+        "group": "val_Object_Localization_8",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.125,
+        "loss": 1.408047080039978,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_66",
+        "group": "val_Object_Localization_66",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6944941878318787,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_49",
+        "group": "val_Object_Localization_49",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5249171257019043,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_117",
+        "group": "val_Object_Localization_117",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.9000983834266663,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_84",
+        "group": "val_Object_Localization_84",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0564523935317993,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_18",
+        "group": "val_Object_Localization_18",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.0,
+        "loss": 0.31566911935806274,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_89",
+        "group": "val_Object_Localization_89",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.0,
+        "loss": 0.31477585434913635,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_68",
+        "group": "val_Object_Localization_68",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7593845129013062,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_91",
+        "group": "val_Object_Localization_91",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.125,
+        "loss": 0.7588896155357361,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_101",
+        "group": "val_Object_Localization_101",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.125,
+        "loss": 0.7591554522514343,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_94",
+        "group": "val_Object_Localization_94",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6958808302879333,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_114",
+        "group": "val_Object_Localization_114",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.8994219303131104,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_122",
+        "group": "val_Object_Localization_122",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6955798864364624,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_17",
+        "group": "val_Object_Localization_17",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.875,
+        "loss": 0.3499576151371002,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_19",
+        "group": "val_Object_Localization_19",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8277997970581055,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_1",
+        "group": "val_Object_Localization_1",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0553228855133057,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_61",
+        "group": "val_Object_Localization_61",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.827951192855835,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_120",
+        "group": "val_Object_Localization_120",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5258342623710632,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_36",
+        "group": "val_Object_Localization_36",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9006216526031494,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_35",
+        "group": "val_Object_Localization_35",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.475713312625885,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_9",
+        "group": "val_Object_Localization_9",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6957537531852722,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_33",
+        "group": "val_Object_Localization_33",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8276094794273376,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_85",
+        "group": "val_Object_Localization_85",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8275410532951355,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_107",
+        "group": "val_Object_Localization_107",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6962164044380188,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_79",
+        "group": "val_Object_Localization_79",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.0,
+        "loss": 0.3160180151462555,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_105",
+        "group": "val_Object_Localization_105",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.625,
+        "loss": 1.0567028522491455,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_109",
+        "group": "val_Object_Localization_109",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.140014886856079,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_92",
+        "group": "val_Object_Localization_92",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9004735350608826,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_2",
+        "group": "val_Object_Localization_2",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.75,
+        "loss": 0.3878476917743683,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_118",
+        "group": "val_Object_Localization_118",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8277943134307861,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_14",
+        "group": "val_Object_Localization_14",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.828998327255249,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_86",
+        "group": "val_Object_Localization_86",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5780007243156433,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_12",
+        "group": "val_Object_Localization_12",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5256259441375732,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_58",
+        "group": "val_Object_Localization_58",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.625,
+        "loss": 0.43154966831207275,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_46",
+        "group": "val_Object_Localization_46",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.82844078540802,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_56",
+        "group": "val_Object_Localization_56",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.875,
+        "loss": 0.35241177678108215,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_39",
+        "group": "val_Object_Localization_39",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9760077595710754,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_96",
+        "group": "val_Object_Localization_96",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8285826444625854,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_23",
+        "group": "val_Object_Localization_23",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.634026825428009,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_48",
+        "group": "val_Object_Localization_48",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6353983879089355,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_111",
+        "group": "val_Object_Localization_111",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.5,
+        "loss": 0.9759822487831116,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_95",
+        "group": "val_Object_Localization_95",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.25,
+        "loss": 1.50376296043396,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_72",
+        "group": "val_Object_Localization_72",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.47611624002456665,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_22",
+        "group": "val_Object_Localization_22",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.47609734535217285,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_75",
+        "group": "val_Object_Localization_75",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6348361372947693,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_43",
+        "group": "val_Object_Localization_43",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.43171992897987366,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_112",
+        "group": "val_Object_Localization_112",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5247005224227905,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_55",
+        "group": "val_Object_Localization_55",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8279986381530762,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_102",
+        "group": "val_Object_Localization_102",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6948564648628235,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_73",
+        "group": "val_Object_Localization_73",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.4760233759880066,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_116",
+        "group": "val_Object_Localization_116",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9010562896728516,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_4",
+        "group": "val_Object_Localization_4",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0556104183197021,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_77",
+        "group": "val_Object_Localization_77",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.47553008794784546,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_47",
+        "group": "val_Object_Localization_47",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8273306488990784,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_25",
+        "group": "val_Object_Localization_25",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9011515378952026,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_41",
+        "group": "val_Object_Localization_41",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6339457035064697,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_62",
+        "group": "val_Object_Localization_62",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9790140986442566,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_30",
+        "group": "val_Object_Localization_30",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.875,
+        "loss": 1.2277534008026123,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_28",
+        "group": "val_Object_Localization_28",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8280637264251709,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_97",
+        "group": "val_Object_Localization_97",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6349863409996033,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_59",
+        "group": "val_Object_Localization_59",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5254504084587097,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_10",
+        "group": "val_Object_Localization_10",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9000766277313232,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_57",
+        "group": "val_Object_Localization_57",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.25,
+        "loss": 0.5788137912750244,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_81",
+        "group": "val_Object_Localization_81",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9757225513458252,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_67",
+        "group": "val_Object_Localization_67",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.75,
+        "loss": 0.16210880875587463,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_53",
+        "group": "val_Object_Localization_53",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0568428039550781,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_71",
+        "group": "val_Object_Localization_71",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.75,
+        "loss": 1.1402393579483032,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_119",
+        "group": "val_Object_Localization_119",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5784242153167725,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_110",
+        "group": "val_Object_Localization_110",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5252779722213745,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_106",
+        "group": "val_Object_Localization_106",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.827994704246521,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_51",
+        "group": "val_Object_Localization_51",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.25,
+        "loss": 0.5782967209815979,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_76",
+        "group": "val_Object_Localization_76",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9771040678024292,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_63",
+        "group": "val_Object_Localization_63",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.625,
+        "loss": 1.0559892654418945,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_93",
+        "group": "val_Object_Localization_93",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6949714422225952,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_7",
+        "group": "val_Object_Localization_7",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -1.0,
+        "loss": 1.3159441947937012,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_38",
+        "group": "val_Object_Localization_38",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6964259147644043,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_103",
+        "group": "val_Object_Localization_103",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9008439183235168,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_21",
+        "group": "val_Object_Localization_21",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6963561773300171,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_74",
+        "group": "val_Object_Localization_74",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.875,
+        "loss": 0.3500401973724365,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_34",
+        "group": "val_Object_Localization_34",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6948114037513733,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_69",
+        "group": "val_Object_Localization_69",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.25,
+        "loss": 0.5785546898841858,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_29",
+        "group": "val_Object_Localization_29",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.43090999126434326,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_31",
+        "group": "val_Object_Localization_31",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8270201086997986,
+        "correct": false
+      },
+      {
+        "id": "val_Object_Localization_82",
+        "group": "val_Object_Localization_82",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6958850026130676,
+        "correct": true
+      },
+      {
+        "id": "val_Object_Localization_70",
+        "group": "val_Object_Localization_70",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.38877439498901367,
+        "correct": true
+      }
+    ],
+    "Visual_Similarity": [
+      {
+        "id": "val_Visual_Similarity_24",
+        "group": "val_Visual_Similarity_24",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7611621022224426,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_35",
+        "group": "val_Visual_Similarity_35",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9015347957611084,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_14",
+        "group": "val_Visual_Similarity_14",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0603859424591064,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_59",
+        "group": "val_Visual_Similarity_59",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3911273181438446,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_77",
+        "group": "val_Visual_Similarity_77",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5276287794113159,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_7",
+        "group": "val_Visual_Similarity_7",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5285396575927734,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_116",
+        "group": "val_Visual_Similarity_116",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.4338510036468506,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_80",
+        "group": "val_Visual_Similarity_80",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5801887512207031,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_93",
+        "group": "val_Visual_Similarity_93",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.125,
+        "loss": 0.28465181589126587,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_61",
+        "group": "val_Visual_Similarity_61",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.75,
+        "loss": 1.1436474323272705,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_95",
+        "group": "val_Visual_Similarity_95",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9791877269744873,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_105",
+        "group": "val_Visual_Similarity_105",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.875,
+        "loss": 1.2280391454696655,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_60",
+        "group": "val_Visual_Similarity_60",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5796950459480286,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_99",
+        "group": "val_Visual_Similarity_99",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3918667435646057,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_18",
+        "group": "val_Visual_Similarity_18",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9802345633506775,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_52",
+        "group": "val_Visual_Similarity_52",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6996755599975586,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_111",
+        "group": "val_Visual_Similarity_111",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3908117115497589,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_21",
+        "group": "val_Visual_Similarity_21",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6366388201713562,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_30",
+        "group": "val_Visual_Similarity_30",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5276147127151489,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_49",
+        "group": "val_Visual_Similarity_49",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8316726684570312,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_134",
+        "group": "val_Visual_Similarity_134",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6968550086021423,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_66",
+        "group": "val_Visual_Similarity_66",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6421703100204468,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_119",
+        "group": "val_Visual_Similarity_119",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8303927779197693,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_97",
+        "group": "val_Visual_Similarity_97",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8340428471565247,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_5",
+        "group": "val_Visual_Similarity_5",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7625837326049805,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_109",
+        "group": "val_Visual_Similarity_109",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8340614438056946,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_106",
+        "group": "val_Visual_Similarity_106",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.875,
+        "loss": 0.35140565037727356,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_82",
+        "group": "val_Visual_Similarity_82",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.25,
+        "loss": 0.10623715072870255,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_130",
+        "group": "val_Visual_Similarity_130",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0588598251342773,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_121",
+        "group": "val_Visual_Similarity_121",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8315535187721252,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_6",
+        "group": "val_Visual_Similarity_6",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9778147339820862,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_108",
+        "group": "val_Visual_Similarity_108",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0646098852157593,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_125",
+        "group": "val_Visual_Similarity_125",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5784297585487366,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_113",
+        "group": "val_Visual_Similarity_113",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6367828249931335,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_43",
+        "group": "val_Visual_Similarity_43",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6409105658531189,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_16",
+        "group": "val_Visual_Similarity_16",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.125,
+        "loss": 0.2843627333641052,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_1",
+        "group": "val_Visual_Similarity_1",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.4787052869796753,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_48",
+        "group": "val_Visual_Similarity_48",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9766854047775269,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_25",
+        "group": "val_Visual_Similarity_25",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9806945323944092,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_102",
+        "group": "val_Visual_Similarity_102",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9791059494018555,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_131",
+        "group": "val_Visual_Similarity_131",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.4791702628135681,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_92",
+        "group": "val_Visual_Similarity_92",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8330618739128113,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_126",
+        "group": "val_Visual_Similarity_126",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5873652696609497,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_91",
+        "group": "val_Visual_Similarity_91",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.875,
+        "loss": 0.35350465774536133,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_117",
+        "group": "val_Visual_Similarity_117",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.43204718828201294,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_115",
+        "group": "val_Visual_Similarity_115",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8310924768447876,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_107",
+        "group": "val_Visual_Similarity_107",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5792311429977417,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_70",
+        "group": "val_Visual_Similarity_70",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5818321108818054,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_42",
+        "group": "val_Visual_Similarity_42",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6388718485832214,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_71",
+        "group": "val_Visual_Similarity_71",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9803301095962524,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_55",
+        "group": "val_Visual_Similarity_55",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.4802226424217224,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_87",
+        "group": "val_Visual_Similarity_87",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.43606388568878174,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_104",
+        "group": "val_Visual_Similarity_104",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7621015310287476,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_96",
+        "group": "val_Visual_Similarity_96",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.625,
+        "loss": 1.0575978755950928,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_135",
+        "group": "val_Visual_Similarity_135",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.0,
+        "loss": 0.31783172488212585,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_79",
+        "group": "val_Visual_Similarity_79",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.0,
+        "loss": 0.319332093000412,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_9",
+        "group": "val_Visual_Similarity_9",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5285781025886536,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_53",
+        "group": "val_Visual_Similarity_53",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9055274724960327,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_37",
+        "group": "val_Visual_Similarity_37",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6976901888847351,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_64",
+        "group": "val_Visual_Similarity_64",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5786647200584412,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_41",
+        "group": "val_Visual_Similarity_41",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9786365032196045,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_69",
+        "group": "val_Visual_Similarity_69",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7648344039916992,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_76",
+        "group": "val_Visual_Similarity_76",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.4347831904888153,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_22",
+        "group": "val_Visual_Similarity_22",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6366734504699707,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_19",
+        "group": "val_Visual_Similarity_19",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6370947957038879,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_72",
+        "group": "val_Visual_Similarity_72",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.75,
+        "loss": 1.14256751537323,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_85",
+        "group": "val_Visual_Similarity_85",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8301699757575989,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_112",
+        "group": "val_Visual_Similarity_112",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6973171234130859,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_98",
+        "group": "val_Visual_Similarity_98",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9028756022453308,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_78",
+        "group": "val_Visual_Similarity_78",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3906792104244232,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_67",
+        "group": "val_Visual_Similarity_67",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7624262571334839,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_100",
+        "group": "val_Visual_Similarity_100",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.4328501224517822,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_50",
+        "group": "val_Visual_Similarity_50",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7620224952697754,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_68",
+        "group": "val_Visual_Similarity_68",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6970381140708923,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_57",
+        "group": "val_Visual_Similarity_57",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9040520787239075,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_56",
+        "group": "val_Visual_Similarity_56",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5806966423988342,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_11",
+        "group": "val_Visual_Similarity_11",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6978909373283386,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_38",
+        "group": "val_Visual_Similarity_38",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.70119708776474,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_129",
+        "group": "val_Visual_Similarity_129",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.125,
+        "loss": 0.285149484872818,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_20",
+        "group": "val_Visual_Similarity_20",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.4318453371524811,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_74",
+        "group": "val_Visual_Similarity_74",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.637173593044281,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_101",
+        "group": "val_Visual_Similarity_101",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5832125544548035,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_65",
+        "group": "val_Visual_Similarity_65",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6375038623809814,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_28",
+        "group": "val_Visual_Similarity_28",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5273399353027344,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_17",
+        "group": "val_Visual_Similarity_17",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.6983786821365356,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_47",
+        "group": "val_Visual_Similarity_47",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.764357328414917,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_62",
+        "group": "val_Visual_Similarity_62",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8304309844970703,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_26",
+        "group": "val_Visual_Similarity_26",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.125,
+        "loss": 0.6389399766921997,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_124",
+        "group": "val_Visual_Similarity_124",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.4769616723060608,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_40",
+        "group": "val_Visual_Similarity_40",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9810539484024048,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_54",
+        "group": "val_Visual_Similarity_54",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9780920743942261,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_88",
+        "group": "val_Visual_Similarity_88",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.375,
+        "loss": 0.5285310745239258,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_10",
+        "group": "val_Visual_Similarity_10",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5791998505592346,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_128",
+        "group": "val_Visual_Similarity_128",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.25,
+        "loss": 0.8341069221496582,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_133",
+        "group": "val_Visual_Similarity_133",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 1.25,
+        "loss": 0.2563483715057373,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_32",
+        "group": "val_Visual_Similarity_32",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.4786991477012634,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_114",
+        "group": "val_Visual_Similarity_114",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.625,
+        "loss": 0.43358901143074036,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_73",
+        "group": "val_Visual_Similarity_73",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5797749757766724,
+        "correct": true
+      },
+      {
+        "id": "val_Visual_Similarity_127",
+        "group": "val_Visual_Similarity_127",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9029927253723145,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_63",
+        "group": "val_Visual_Similarity_63",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.5,
+        "loss": 0.9797248840332031,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_33",
+        "group": "val_Visual_Similarity_33",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7628212571144104,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_86",
+        "group": "val_Visual_Similarity_86",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.125,
+        "loss": 0.7641528844833374,
+        "correct": false
+      },
+      {
+        "id": "val_Visual_Similarity_31",
+        "group": "val_Visual_Similarity_31",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.75,
+        "loss": 0.3900050222873688,
+        "correct": true
+      }
+    ],
+    "Art_Style": [
+      {
+        "id": "val_Art_Style_14",
+        "group": "val_Art_Style_14",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6668882966041565,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_86",
+        "group": "val_Art_Style_86",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.5205074548721313,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_82",
+        "group": "val_Art_Style_82",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.9360966682434082,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_54",
+        "group": "val_Art_Style_54",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.875,
+        "loss": 0.3672281503677368,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_18",
+        "group": "val_Art_Style_18",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.1592252254486084,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_99",
+        "group": "val_Art_Style_99",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.9242165088653564,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_5",
+        "group": "val_Art_Style_5",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.875,
+        "loss": 0.39204710721969604,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_41",
+        "group": "val_Art_Style_41",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6458587050437927,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_69",
+        "group": "val_Art_Style_69",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.1655702590942383,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_93",
+        "group": "val_Art_Style_93",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5645478963851929,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_80",
+        "group": "val_Art_Style_80",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.625,
+        "loss": 0.19674119353294373,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_89",
+        "group": "val_Art_Style_89",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.5283042192459106,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_75",
+        "group": "val_Art_Style_75",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.125,
+        "loss": 0.33328118920326233,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_37",
+        "group": "val_Art_Style_37",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.5,
+        "loss": 1.7741329669952393,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_91",
+        "group": "val_Art_Style_91",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.49886175990104675,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_70",
+        "group": "val_Art_Style_70",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.625,
+        "loss": 0.47411230206489563,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_25",
+        "group": "val_Art_Style_25",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.6089549660682678,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_103",
+        "group": "val_Art_Style_103",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.625,
+        "loss": 1.0886244773864746,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_20",
+        "group": "val_Art_Style_20",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7946720719337463,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_35",
+        "group": "val_Art_Style_35",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.625,
+        "loss": 1.8571326732635498,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_68",
+        "group": "val_Art_Style_68",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.875,
+        "loss": 0.38028714060783386,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_98",
+        "group": "val_Art_Style_98",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8494049906730652,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_40",
+        "group": "val_Art_Style_40",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.9842859506607056,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_114",
+        "group": "val_Art_Style_114",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.1667207479476929,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_6",
+        "group": "val_Art_Style_6",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.75,
+        "loss": 0.4103744626045227,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_71",
+        "group": "val_Art_Style_71",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.875,
+        "loss": 0.3809588849544525,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_29",
+        "group": "val_Art_Style_29",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.9149821996688843,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_19",
+        "group": "val_Art_Style_19",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.625,
+        "loss": 0.4688541889190674,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_8",
+        "group": "val_Art_Style_8",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.5,
+        "loss": 0.23106421530246735,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_55",
+        "group": "val_Art_Style_55",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.7219439744949341,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_3",
+        "group": "val_Art_Style_3",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.48835116624832153,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_112",
+        "group": "val_Art_Style_112",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.125,
+        "loss": 0.31666502356529236,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_33",
+        "group": "val_Art_Style_33",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.1517889499664307,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_21",
+        "group": "val_Art_Style_21",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.75,
+        "loss": 0.21219584345817566,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_109",
+        "group": "val_Art_Style_109",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.875,
+        "loss": 0.18963471055030823,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_96",
+        "group": "val_Art_Style_96",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.5104851722717285,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_78",
+        "group": "val_Art_Style_78",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.5,
+        "loss": 1.0140526294708252,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_34",
+        "group": "val_Art_Style_34",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9339373111724854,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_4",
+        "group": "val_Art_Style_4",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.25,
+        "loss": 0.5920341610908508,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_81",
+        "group": "val_Art_Style_81",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.875,
+        "loss": 0.1928006261587143,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_24",
+        "group": "val_Art_Style_24",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5879310965538025,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_77",
+        "group": "val_Art_Style_77",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.9234762191772461,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_101",
+        "group": "val_Art_Style_101",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.17021644115448,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_53",
+        "group": "val_Art_Style_53",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.625,
+        "loss": 1.073879599571228,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_13",
+        "group": "val_Art_Style_13",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.1655385494232178,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_62",
+        "group": "val_Art_Style_62",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.125,
+        "loss": 1.481385588645935,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_2",
+        "group": "val_Art_Style_2",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.5,
+        "loss": 0.49300146102905273,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_65",
+        "group": "val_Art_Style_65",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.375,
+        "loss": 0.25790825486183167,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_23",
+        "group": "val_Art_Style_23",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.5,
+        "loss": 1.736411452293396,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_28",
+        "group": "val_Art_Style_28",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.25,
+        "loss": 0.6173939108848572,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_50",
+        "group": "val_Art_Style_50",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.5,
+        "loss": 1.0090093612670898,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_42",
+        "group": "val_Art_Style_42",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7955611348152161,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_107",
+        "group": "val_Art_Style_107",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.5459223985671997,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_43",
+        "group": "val_Art_Style_43",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.4909517168998718,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_59",
+        "group": "val_Art_Style_43",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.173905372619629,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_64",
+        "group": "val_Art_Style_64",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.625,
+        "loss": 1.092336654663086,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_113",
+        "group": "val_Art_Style_113",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.0,
+        "loss": 0.33977803587913513,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_52",
+        "group": "val_Art_Style_52",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.5,
+        "loss": 0.5029935240745544,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_90",
+        "group": "val_Art_Style_90",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8534228205680847,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_117",
+        "group": "val_Art_Style_117",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.625,
+        "loss": 0.23548610508441925,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_51",
+        "group": "val_Art_Style_51",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -2.5,
+        "loss": 2.6448068618774414,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_56",
+        "group": "val_Art_Style_56",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.721549391746521,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_31",
+        "group": "val_Art_Style_31",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7824786901473999,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_105",
+        "group": "val_Art_Style_105",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.125,
+        "loss": 0.8026354312896729,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_12",
+        "group": "val_Art_Style_12",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.8159558773040771,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_85",
+        "group": "val_Art_Style_85",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.625,
+        "loss": 0.2210439294576645,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_57",
+        "group": "val_Art_Style_57",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6433128118515015,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_97",
+        "group": "val_Art_Style_97",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.875,
+        "loss": 0.39188438653945923,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_63",
+        "group": "val_Art_Style_63",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.5,
+        "loss": 1.0118170976638794,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_76",
+        "group": "val_Art_Style_76",
+        "gold": 1,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.710704505443573,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_17",
+        "group": "val_Art_Style_17",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.125,
+        "loss": 0.7778643369674683,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_104",
+        "group": "val_Art_Style_104",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.125,
+        "loss": 0.775143563747406,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_66",
+        "group": "val_Art_Style_66",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.8531758189201355,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_95",
+        "group": "val_Art_Style_95",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.25,
+        "loss": 0.9172589778900146,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_46",
+        "group": "val_Art_Style_46",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.375,
+        "loss": 0.9306609630584717,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_26",
+        "group": "val_Art_Style_26",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.375,
+        "loss": 0.574710488319397,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_87",
+        "group": "val_Art_Style_87",
+        "gold": 0,
+        "prediction": 0,
+        "margin": 0.0,
+        "loss": 0.7224739789962769,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_60",
+        "group": "val_Art_Style_60",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.625,
+        "loss": 0.45131736993789673,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_10",
+        "group": "val_Art_Style_10",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -1.375,
+        "loss": 1.648586392402649,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_49",
+        "group": "val_Art_Style_49",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.75,
+        "loss": 1.152862787246704,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_111",
+        "group": "val_Art_Style_111",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 1.375,
+        "loss": 0.24719937145709991,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_84",
+        "group": "val_Art_Style_84",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 0.125,
+        "loss": 0.6563884615898132,
+        "correct": true
+      },
+      {
+        "id": "val_Art_Style_100",
+        "group": "val_Art_Style_100",
+        "gold": 1,
+        "prediction": 0,
+        "margin": -0.375,
+        "loss": 0.9217710494995117,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_30",
+        "group": "val_Art_Style_30",
+        "gold": 0,
+        "prediction": 1,
+        "margin": -0.125,
+        "loss": 0.7744828462600708,
+        "correct": false
+      },
+      {
+        "id": "val_Art_Style_79",
+        "group": "val_Art_Style_30",
+        "gold": 1,
+        "prediction": 1,
+        "margin": 2.0,
+        "loss": 0.181019589304924,
+        "correct": true
+      }
+    ]
+  },
+  "source_holdout": [
+    {
+      "id": "reflectance-0576",
+      "group": "reflectance-0576",
+      "gold": 1,
+      "prediction": 2,
+      "margin": -0.5,
+      "loss": 1.2061471939086914,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0577",
+      "group": "reflectance-0577",
+      "gold": 1,
+      "prediction": 2,
+      "margin": -0.5,
+      "loss": 1.2064530849456787,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0578",
+      "group": "reflectance-0578",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.25,
+      "loss": 0.9041372537612915,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0579",
+      "group": "reflectance-0579",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.25,
+      "loss": 0.90450119972229,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0580",
+      "group": "reflectance-0580",
+      "gold": 1,
+      "prediction": 2,
+      "margin": -0.125,
+      "loss": 0.9836139678955078,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0581",
+      "group": "reflectance-0581",
+      "gold": 2,
+      "prediction": 1,
+      "margin": 0.0,
+      "loss": 1.02387535572052,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0582",
+      "group": "reflectance-0582",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.125,
+      "loss": 0.9129999279975891,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0583",
+      "group": "reflectance-0583",
+      "gold": 0,
+      "prediction": 2,
+      "margin": -0.875,
+      "loss": 1.6219677925109863,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0584",
+      "group": "reflectance-0584",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.125,
+      "loss": 0.9804365634918213,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0585",
+      "group": "reflectance-0585",
+      "gold": 0,
+      "prediction": 2,
+      "margin": -0.375,
+      "loss": 1.2793174982070923,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0586",
+      "group": "reflectance-0586",
+      "gold": 1,
+      "prediction": 1,
+      "margin": 0.0,
+      "loss": 1.0603606700897217,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0587",
+      "group": "reflectance-0587",
+      "gold": 1,
+      "prediction": 2,
+      "margin": -0.75,
+      "loss": 1.5636593103408813,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0588",
+      "group": "reflectance-0588",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.375,
+      "loss": 0.8663906455039978,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0589",
+      "group": "reflectance-0589",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.125,
+      "loss": 0.9801998138427734,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0590",
+      "group": "reflectance-0590",
+      "gold": 2,
+      "prediction": 0,
+      "margin": -0.375,
+      "loss": 1.1466491222381592,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0591",
+      "group": "reflectance-0591",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.375,
+      "loss": 0.832253634929657,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0592",
+      "group": "reflectance-0592",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.375,
+      "loss": 0.8661255836486816,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0593",
+      "group": "reflectance-0593",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.625,
+      "loss": 0.6719430088996887,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0594",
+      "group": "reflectance-0594",
+      "gold": 1,
+      "prediction": 2,
+      "margin": -0.375,
+      "loss": 1.3205325603485107,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0595",
+      "group": "reflectance-0595",
+      "gold": 2,
+      "prediction": 0,
+      "margin": -0.125,
+      "loss": 0.9829896688461304,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0596",
+      "group": "reflectance-0596",
+      "gold": 2,
+      "prediction": 0,
+      "margin": -0.25,
+      "loss": 1.1209192276000977,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0597",
+      "group": "reflectance-0597",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.25,
+      "loss": 0.7888556718826294,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0598",
+      "group": "reflectance-0598",
+      "gold": 0,
+      "prediction": 0,
+      "margin": 0.625,
+      "loss": 0.670430064201355,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0599",
+      "group": "reflectance-0599",
+      "gold": 0,
+      "prediction": 2,
+      "margin": -0.125,
+      "loss": 1.1052616834640503,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0600",
+      "group": "reflectance-0600",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.125,
+      "loss": 0.8342828750610352,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0601",
+      "group": "reflectance-0601",
+      "gold": 1,
+      "prediction": 2,
+      "margin": -0.5,
+      "loss": 1.370425820350647,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0602",
+      "group": "reflectance-0602",
+      "gold": 0,
+      "prediction": 1,
+      "margin": -0.25,
+      "loss": 1.2303274869918823,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0603",
+      "group": "reflectance-0603",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.125,
+      "loss": 0.9811025857925415,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0604",
+      "group": "reflectance-0604",
+      "gold": 2,
+      "prediction": 2,
+      "margin": 0.125,
+      "loss": 0.9804276823997498,
+      "correct": true
+    },
+    {
+      "id": "reflectance-0605",
+      "group": "reflectance-0605",
+      "gold": 1,
+      "prediction": 2,
+      "margin": -0.5,
+      "loss": 1.331834077835083,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0606",
+      "group": "reflectance-0606",
+      "gold": 0,
+      "prediction": 2,
+      "margin": -0.25,
+      "loss": 1.153947353363037,
+      "correct": false
+    },
+    {
+      "id": "reflectance-0607",
+      "group": "reflectance-0607",
+      "gold": 0,
+      "prediction": 2,
+      "margin": -0.25,
+      "loss": 1.1210790872573853,
+      "correct": false
+    }
+  ]
+}

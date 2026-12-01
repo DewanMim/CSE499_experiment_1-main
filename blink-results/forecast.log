@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.17s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.12s/it]
+Forecasting Jigsaw
+  Spatial_Relation: {'margin': 'positive', 'loss': 'uncertain'}
+  Object_Localization: {'margin': 'uncertain', 'loss': 'uncertain'}
+  Visual_Similarity: {'margin': 'uncertain', 'loss': 'uncertain', 'paired': 'uncertain', 'two_order_control': 'positive'}
+  Art_Style: {'margin': 'positive', 'loss': 'positive', 'paired': 'negative', 'two_order_control': 'negative'}
+Forecasting Relative_Reflectance
+  Spatial_Relation: {'margin': 'uncertain', 'loss': 'positive'}
+  Object_Localization: {'margin': 'positive', 'loss': 'uncertain'}
+  Visual_Similarity: {'margin': 'positive', 'loss': 'positive', 'paired': 'positive', 'two_order_control': 'positive'}
+  Art_Style: {'margin': 'uncertain', 'loss': 'positive', 'paired': 'uncertain', 'two_order_control': 'uncertain'}

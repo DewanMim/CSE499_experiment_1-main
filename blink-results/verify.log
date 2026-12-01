@@ -1,0 +1,12 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.06s/it]
+Scoring held-out base Qwen
+Training and evaluating Jigsaw
+  step 16/64, loss 0.691
+  step 32/64, loss 0.746
+  step 48/64, loss 0.664
+  step 64/64, loss 0.482
+Training and evaluating Relative_Reflectance
+  step 16/64, loss 1.255
+  step 32/64, loss 1.055
+  step 48/64, loss 0.956
+  step 64/64, loss 0.977

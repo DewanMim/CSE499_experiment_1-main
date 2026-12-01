@@ -1,0 +1,66 @@
+{
+  "all_pairs": {
+    "margin": {
+      "pairs": 8,
+      "called": 4,
+      "warnings": 0,
+      "clear_negatives": 0,
+      "hits": 0,
+      "false_alarms": 0,
+      "unresolved_warnings": 0,
+      "coverage": 0.5,
+      "recall": null,
+      "precision_resolved": null
+    },
+    "loss": {
+      "pairs": 8,
+      "called": 4,
+      "warnings": 0,
+      "clear_negatives": 0,
+      "hits": 0,
+      "false_alarms": 0,
+      "unresolved_warnings": 0,
+      "coverage": 0.5,
+      "recall": null,
+      "precision_resolved": null
+    }
+  },
+  "two_candidate_pairs": {
+    "margin": {
+      "pairs": 4,
+      "called": 2,
+      "warnings": 0,
+      "clear_negatives": 0,
+      "hits": 0,
+      "false_alarms": 0,
+      "unresolved_warnings": 0,
+      "coverage": 0.5,
+      "recall": null,
+      "precision_resolved": null
+    },
+    "paired": {
+      "pairs": 4,
+      "called": 2,
+      "warnings": 1,
+      "clear_negatives": 0,
+      "hits": 0,
+      "false_alarms": 1,
+      "unresolved_warnings": 0,
+      "coverage": 0.5,
+      "recall": null,
+      "precision_resolved": 0.0
+    },
+    "two_order_control": {
+      "pairs": 4,
+      "called": 3,
+      "warnings": 1,
+      "clear_negatives": 0,
+      "hits": 0,
+      "false_alarms": 1,
+      "unresolved_warnings": 0,
+      "coverage": 0.75,
+      "recall": null,
+      "precision_resolved": 0.0
+    }
+  }
+}

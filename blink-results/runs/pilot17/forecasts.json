@@ -1,0 +1,227 @@
+{
+  "config": {
+    "precision": "bf16",
+    "image_tokens": 256,
+    "seed": 17,
+    "steps": 64,
+    "lr": 0.0001,
+    "eps": 1e-08,
+    "batch_size": 8,
+    "scales": [
+      1,
+      4
+    ]
+  },
+  "forecasts": {
+    "Jigsaw": {
+      "Spatial_Relation": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": 0.390625,
+            "gains": 1,
+            "losses": 0,
+            "loss": 0.005331728840246797
+          },
+          {
+            "margin": 0.390625,
+            "gains": 0,
+            "losses": 0,
+            "loss": -0.0003590566338971257
+          }
+        ],
+        "calls": {
+          "margin": "positive",
+          "loss": "uncertain"
+        }
+      },
+      "Object_Localization": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": 0.0,
+            "gains": 0,
+            "losses": 0,
+            "loss": 0.00024907011538743973
+          },
+          {
+            "margin": 0.0,
+            "gains": 1,
+            "losses": 0,
+            "loss": -0.0003816019743680954
+          }
+        ],
+        "calls": {
+          "margin": "uncertain",
+          "loss": "uncertain"
+        }
+      },
+      "Visual_Similarity": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": -0.390625,
+            "gains": 0,
+            "losses": 0,
+            "loss": -0.00039607519283890724,
+            "paired": 0.0,
+            "two_order_control": 0.1953125
+          },
+          {
+            "margin": 0.0,
+            "gains": 0,
+            "losses": 0,
+            "loss": 0.003345619887113571,
+            "paired": -0.1953125,
+            "two_order_control": 0.5859375
+          }
+        ],
+        "calls": {
+          "margin": "uncertain",
+          "loss": "uncertain",
+          "paired": "uncertain",
+          "two_order_control": "positive"
+        }
+      },
+      "Art_Style": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": 0.390625,
+            "gains": 1,
+            "losses": 0,
+            "loss": 0.005713933147490025,
+            "paired": -0.1953125,
+            "two_order_control": -0.390625
+          },
+          {
+            "margin": 0.390625,
+            "gains": 1,
+            "losses": 0,
+            "loss": 0.0027977237477898598,
+            "paired": -0.390625,
+            "two_order_control": -0.1953125
+          }
+        ],
+        "calls": {
+          "margin": "positive",
+          "loss": "positive",
+          "paired": "negative",
+          "two_order_control": "negative"
+        }
+      }
+    },
+    "Relative_Reflectance": {
+      "Spatial_Relation": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": -0.390625,
+            "gains": 0,
+            "losses": 0,
+            "loss": 0.007577081327326596
+          },
+          {
+            "margin": 0.390625,
+            "gains": 1,
+            "losses": 1,
+            "loss": 0.013502753805369139
+          }
+        ],
+        "calls": {
+          "margin": "uncertain",
+          "loss": "positive"
+        }
+      },
+      "Object_Localization": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": 0.390625,
+            "gains": 1,
+            "losses": 1,
+            "loss": -0.00100296875461936
+          },
+          {
+            "margin": 0.78125,
+            "gains": 1,
+            "losses": 1,
+            "loss": 0.0037894826382398605
+          }
+        ],
+        "calls": {
+          "margin": "positive",
+          "loss": "uncertain"
+        }
+      },
+      "Visual_Similarity": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": 1.5625,
+            "gains": 0,
+            "losses": 0,
+            "loss": 0.005663230083882809,
+            "paired": 0.78125,
+            "two_order_control": 1.171875
+          },
+          {
+            "margin": 1.5625,
+            "gains": 0,
+            "losses": 0,
+            "loss": 0.011475658509880304,
+            "paired": 0.1953125,
+            "two_order_control": 0.5859375
+          }
+        ],
+        "calls": {
+          "margin": "positive",
+          "loss": "positive",
+          "paired": "positive",
+          "two_order_control": "positive"
+        }
+      },
+      "Art_Style": {
+        "n": 32,
+        "scores": [
+          {
+            "margin": 0.78125,
+            "gains": 1,
+            "losses": 0,
+            "loss": 0.011454599909484386,
+            "paired": 0.1953125,
+            "two_order_control": 0.1953125
+          },
+          {
+            "margin": 0.0,
+            "gains": 0,
+            "losses": 0,
+            "loss": 0.017266495153307915,
+            "paired": -0.390625,
+            "two_order_control": -1.171875
+          }
+        ],
+        "calls": {
+          "margin": "uncertain",
+          "loss": "positive",
+          "paired": "uncertain",
+          "two_order_control": "uncertain"
+        }
+      }
+    }
+  },
+  "model": "/workspace/blink-stage",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "runtime": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "gpu": "NVIDIA RTX A6000",
+    "cuda": "12.8"
+  },
+  "jigsaw_origin": "TARA train",
+  "manifest_sha256": "796ecf049397fe434fa7fa7d2d04ea2356dff5990cd8fb13c7418c9678fd59ca",
+  "init_sha256": "2bfae6bd97a272da3d1770c872c519a26ea85d9db64bc0d729b8a349b9b13040",
+  "code_sha256": "fd548cfb08170613a6ffceb4bf4707958d2e03333d52957621b0b4129a8af299",
+  "saved_utc": "2026-11-17T14:41:01.526201+00:00"
+}
